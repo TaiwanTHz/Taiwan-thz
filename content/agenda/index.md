@@ -507,8 +507,8 @@ Alexander Marvin Weiss /Yokohama National University
 </tr>
 
 <tr class="session-row">
-<td>13:00 – 15:30</td>
-<td>Session G: Terahertz Imaging (Chair: Jin-Wei Shi)</td>
+<td>13:00 – 14:30</td>
+<td>Session G: Terahertz Imaging I (Chair: Jin-Wei Shi)</td>
 </tr>
 
 <tr>
@@ -531,12 +531,22 @@ Jung-Ping Liu /Feng Chia University
 <td>14:00 – 14:30</td>
 <td>
 <strong>High-Speed THz Electric Field Imaging System Using a Polarization CMOS Image Sensor</strong><br>
-Okada Ryoma /Nara Institute of Science Technology
+Okada Ryoma /Nara Institute of Science and Technology
 </td>
 </tr>
 
+<tr class="special-row">
+<td>14:30 – 14:50</td>
+<td>Coffee Break</td>
+</tr>
+
+<tr class="session-row">
+<td>14:50 – 16:20</td>
+<td>Session H: Terahertz Imaging II (Chair: Seyed Mostafa Latifi)</td>
+</tr>
+
 <tr>
-<td>14:30 – 15:00</td>
+<td>14:50 – 15:20</td>
 <td>
 <strong>Study of Photon-Drag-Effect-Induced Terahertz Emission in Novel Materials</strong><br>
 Chien-Ming Tu /National Yang Ming Chiao Tung University
@@ -544,7 +554,15 @@ Chien-Ming Tu /National Yang Ming Chiao Tung University
 </tr>
 
 <tr>
-<td>15:00 – 15:30</td>
+<td>15:20 – 15:50</td>
+<td>
+<strong>Towards Real-Time Hyperspectral Terahertz Single-Pixel Imaging</strong><br>
+Seyed Mostafa Latifi /University of Warwick
+</td>
+</tr>
+
+<tr>
+<td>15:50 – 16:20</td>
 <td>
 <strong>Towards in-Vivo Skin Measurements with Single-Pixel THz Spectroscopic Cameras</strong><br>
 Rayko Ivanov Stantchev /National Sun Yat-sen University
@@ -552,12 +570,12 @@ Rayko Ivanov Stantchev /National Sun Yat-sen University
 </tr>
 
 <tr class="special-row">
-<td>15:30 – 15:40</td>
+<td>16:20 – 16:30</td>
 <td>Closing Ceremony</td>
 </tr>
 
 <tr class="special-row">
-<td>15:40 – 20:00</td>
+<td>16:30 – 20:00</td>
 <td>Excursion</td>
 </tr>
 
