@@ -39,7 +39,7 @@ No. 101, Section 2, Kuang-Fu Road, Hsinchu 300, Taiwan
 
 **國立清華大學 劉炯朗館（B1 演講廳）**
 
-[Open the venue in Google Maps](https://maps.app.goo.gl/bjYWRc1ZWxxqwe257)
+[Open the venue in Google Maps](https://maps.app.goo.gl/tEKDK2Hjv37di4F56)
 
 <div class="row">
 
